@@ -1,0 +1,215 @@
+{
+  "DataBlob": "c7m5xjq6jrnnw76vfyinhwne0.meta",
+  "DataBlobHash": "G8om6rdC3Om3/cJCmqnPB90zg1nOeT0W1yMn4xinzJY=",
+  "SubRooms": [
+    {
+      "SubRoomId": 5471798464110836760,
+      "RoomId": 961049107445039489,
+      "UnitySceneId": "a75f7547-79eb-47c6-8986-6767abcb4f92",
+      "Name": "Home",
+      "CurrentSave": {
+        "SubRoomDataSaveId": 113833567,
+        "SubRoomId": 5471798464110836760,
+        "UnityAssetId": null,
+        "ReferencedUnityAssetIds": [
+
+        ],
+        "DataBlob": "2gj5uahdlhydm41bzm1db565c.room",
+        "DataBlobHash": "KTiJRWRW0rKOUISRWc3DNtNivRcM\u002BQ7R3ESvFXspGpk=",
+        "PersistenceVersion": 41,
+        "OMVersion": 0,
+        "SavedByAccountId": 15615013,
+        "SavedOnPlatform": 6,
+        "SavedOnDeviceClass": 3,
+        "Description": "",
+        "ModerationState": 0,
+        "CreatedAt": "2023-03-07T22:30:09.6919684Z",
+        "UgcSubVersion": 41
+      },
+      "LastModeratedSaveModerationState": 0,
+      "IsSandbox": true,
+      "MaxPlayers": 1,
+      "Accessibility": 0,
+      "DefaultMatchmakingPolicy": 0,
+      "ShouldAutoStageSaves": true,
+      "StagedSubRoomDataSaveId": null
+    },
+    {
+      "SubRoomId": 8222152613366716659,
+      "RoomId": 961049107445039489,
+      "UnitySceneId": "a75f7547-79eb-47c6-8986-6767abcb4f92",
+      "Name": "Multiplayer",
+      "CurrentSave": {
+        "SubRoomDataSaveId": 149769539,
+        "SubRoomId": 8222152613366716659,
+        "UnityAssetId": null,
+        "ReferencedUnityAssetIds": [
+
+        ],
+        "DataBlob": "0w714fxzynjcizd2pjkqmjd8v.room",
+        "DataBlobHash": "Tf/B4yKd1fR1bBCLu9Xz5oGlrujDVnIRUmnUY2UBcds=",
+        "PersistenceVersion": 88,
+        "OMVersion": 0,
+        "SavedByAccountId": 15615013,
+        "SavedOnPlatform": 1,
+        "SavedOnDeviceClass": 5,
+        "Description": "",
+        "ModerationState": 0,
+        "CreatedAt": "2023-12-10T20:03:06.0526967Z",
+        "UgcSubVersion": 88
+      },
+      "LastModeratedSaveModerationState": 0,
+      "IsSandbox": true,
+      "MaxPlayers": 20,
+      "Accessibility": 1,
+      "DefaultMatchmakingPolicy": 0,
+      "ShouldAutoStageSaves": true,
+      "StagedSubRoomDataSaveId": null
+    }
+  ],
+  "Roles": [
+    {
+      "AccountId": 15615013,
+      "Role": 255,
+      "LastChangedByAccountId": null,
+      "InvitedRole": 0
+    }
+  ],
+  "Tags": [
+    {
+      "Tag": "roleplay",
+      "Type": 0,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "game",
+      "Type": 0,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "clicker",
+      "Type": 0,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "fun",
+      "Type": 0,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "rp",
+      "Type": 0,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "community",
+      "Type": 2,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "screen",
+      "Type": 2,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "walkvr",
+      "Type": 2,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "teleportvr",
+      "Type": 2,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "junior",
+      "Type": 2,
+      "IsPrimaryGenre": false
+    },
+    {
+      "Tag": "pickup",
+      "Type": 2,
+      "IsPrimaryGenre": false
+    }
+  ],
+  "LoadScreens": [
+    {
+      "ImageName": "1wkkb0nwx4h1xhzw4e97k51ro.jpg",
+      "Title": "Become the best!",
+      "Subtitle": "Get a ton of cookies!"
+    }
+  ],
+  "PromoImages": [
+
+  ],
+  "PromoExternalContent": [
+
+  ],
+  "LastRoomModerationState": 0,
+  "CurrentRoomModerationState": 0,
+  "FlaggedAssets": null,
+  "ModeratorMessage": null,
+  "RoomBanDetails": null,
+  "CurrentSnapshotId": null,
+  "LatestSnapshotId": null,
+  "StagedSnapshotId": null,
+  "CompatibleSnapshotId": null,
+  "PublishStateAvailability": {
+    "CanSaveAsBeta": false,
+    "CanSaveAsUpdate": true,
+    "AvailableUpdateTokenCount": 3,
+    "NextAvailableUpdateDateTimeUtc": null
+  },
+  "RestrictedCircuitsAllowListNames": [
+
+  ],
+  "RoomId": 961049107445039489,
+  "Name": "CookieClicker_3",
+  "FriendlyName": "CookieClicker_3",
+  "Description": "Planned updates: Trading, Lobby, Boxes to buy and get collectable cookies from, being able to cash out cookies for rec room gifts (like bubbles and cake) max once a day\n",
+  "ImageName": "7vgpehpqef7b3ejqj94n498ib.jpg",
+  "WarningMask": 0,
+  "CustomWarning": null,
+  "CreatorAccountId": 15615013,
+  "State": 0,
+  "Accessibility": 1,
+  "PublishState": 0,
+  "SupportsLevelVoting": false,
+  "IsRRO": false,
+  "SupportsScreens": true,
+  "SupportsWalkVR": true,
+  "SupportsTeleportVR": true,
+  "SupportsVRLow": true,
+  "SupportsQuest2": true,
+  "SupportsMobile": true,
+  "SupportsJuniors": true,
+  "AgeRating": 0,
+  "MinLevel": 0,
+  "CreatedAt": "2023-02-17T18:35:05.4338292Z",
+  "PublishedAt": "2023-02-26T22:42:22.9173859Z",
+  "Stats": {
+    "CheerCount": 49,
+    "FavoriteCount": 55,
+    "VisitorCount": 479,
+    "VisitCount": 836
+  },
+  "RankingContext": null,
+  "IsDorm": false,
+  "MaxPlayerCalculationMode": 0,
+  "MaxPlayers": 1,
+  "PersistenceVersion": 88,
+  "CloningAllowed": false,
+  "DisableMicAutoMute": false,
+  "DisableRoomComments": false,
+  "EncryptVoiceChat": false,
+  "LoadScreenLocked": false,
+  "UgcVersion": 1,
+  "IsDeveloperOwned": false,
+  "IsJuniorCreated": false,
+  "CCU": null,
+  "IsRecRoomApproved": false,
+  "ExcludeFromLists": false,
+  "UgcSubVersion": null,
+  "MinUgcSubVersion": null,
+  "BoostCount": 0
+}

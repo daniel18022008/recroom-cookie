@@ -1,0 +1,32 @@
+{
+  "SubRoomId": 8222152613366716659,
+  "RoomId": 961049107445039489,
+  "UnitySceneId": "a75f7547-79eb-47c6-8986-6767abcb4f92",
+  "Name": "Multiplayer",
+  "CurrentSave": {
+    "SubRoomDataSaveId": 149769539,
+    "SubRoomId": 8222152613366716659,
+    "UnityAssetId": null,
+    "ReferencedUnityAssetIds": [
+
+    ],
+    "DataBlob": "0w714fxzynjcizd2pjkqmjd8v.room",
+    "DataBlobHash": "Tf/B4yKd1fR1bBCLu9Xz5oGlrujDVnIRUmnUY2UBcds=",
+    "PersistenceVersion": 88,
+    "OMVersion": 0,
+    "SavedByAccountId": 15615013,
+    "SavedOnPlatform": 1,
+    "SavedOnDeviceClass": 5,
+    "Description": "",
+    "ModerationState": 0,
+    "CreatedAt": "2023-12-10T20:03:06.0526967Z",
+    "UgcSubVersion": 88
+  },
+  "LastModeratedSaveModerationState": 0,
+  "IsSandbox": true,
+  "MaxPlayers": 20,
+  "Accessibility": 1,
+  "DefaultMatchmakingPolicy": 0,
+  "ShouldAutoStageSaves": true,
+  "StagedSubRoomDataSaveId": null
+}
